@@ -9,7 +9,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 const require = createRequire(import.meta.url);
 
-console.log(`Starting Codex MCP Server in stdio mode...`);
+console.error(`Starting Codex MCP Server in stdio mode...`);
 
 // Determine which file to execute
 const scriptPath = resolve(__dirname, "../build", "index.js");
