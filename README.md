@@ -1,4 +1,5 @@
 # Codex MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/Codex-Data/codex-mcp)](https://archestra.ai/mcp-catalog/codex-data__codex-mcp)
 
 An [MCP](https://modelcontextprotocol.org/) server that provides enriched blockchain data from [Codex](https://codex.io). This server can be used with any MCP-compatible client like [Claude Desktop](https://www.anthropic.com/news/claude-desktop).
 
