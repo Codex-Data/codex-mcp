@@ -16,6 +16,10 @@ pnpm install
 pnpm build
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/codex-data-codex-mcp).
+
 ## Usage
 
 To use the MCP Codex Server, you need to have a Codex API key. You can get your key from the [Codex Dashboard](https://dashboard.codex.io).
