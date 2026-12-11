@@ -8,7 +8,7 @@ export async function startServer() {
     // Create a new MCP server instance
     const server = new McpServer({
       name: "Codex-MCP",
-      version: "0.1.3",
+      version: "0.1.4",
     });
 
     // Initialize Codex client
