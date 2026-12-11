@@ -37,10 +37,10 @@
   "homepage": "https://docs.codex.io",
   "repository": {
     "type": "git",
-    "url": "https://github.com/codex-data/codex-mcp"
+    "url": "https://github.com/Codex-Data/codex-mcp"
   },
   "bugs": {
-    "url": "https://github.com/codex-data/codex-mcp/issues"
+    "url": "https://github.com/Codex-Data/codex-mcp/issues"
   },
   "license": "ISC",
   "packageManager": "pnpm@10.7.0",
